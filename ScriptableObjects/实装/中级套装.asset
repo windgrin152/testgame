@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e434d26fefa0d44da14d182d2dd9e1e, type: 3}
+  m_Name: "\u4E2D\u7EA7\u5957\u88C5"
+  m_EditorClassIdentifier: 
+  id: 005
+  itemName: "\u72C2\u6218\u5957"
+  type: 0
+  icon: {fileID: 21300000, guid: 833b1156d5694b74cb7626d44e1adc10, type: 3}
+  price: 300
+  previewPrefab: {fileID: 76020588720556861, guid: bdc8d8cea49a3b040bec834cd981045b, type: 3}
+  extraHp: 450
+  extraAtk: 80
+  extraMana: 150
+  healAmount: 0
+  manaRestoreAmount: 0
+  count: 1
+  quickSlotIndex: -1

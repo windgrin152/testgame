@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6885311512cdf54d80805211c122c3a, type: 3}
+  m_Name: "1\u666E\u901A\u5957\u88C5"
+  m_EditorClassIdentifier: 
+  suitItemData: {fileID: 11400000, guid: 82a0aa7b5d3f3104fbd67f59b0e6ec66, type: 2}
+  warriorConfig:
+    Melee: 0
+    Shield: 1
+    Bow: 0
+    Quiver: 0
+    Staff: 0
+    DuelistOffhand: 0
+    Armor: 0
+    Helmet: 0
+    Shoulder: 0
+    Arm: 0
+    Feet: 0
+    Hair: 16
+    Face: 0
+  archerConfig:
+    Melee: 0
+    Shield: 0
+    Bow: 0
+    Quiver: 0
+    Staff: 0
+    DuelistOffhand: 0
+    Armor: 0
+    Helmet: 0
+    Shoulder: 0
+    Arm: 0
+    Feet: 0
+    Hair: 16
+    Face: 0
+  elementalistConfig:
+    Melee: 0
+    Shield: 0
+    Bow: 0
+    Quiver: 0
+    Staff: 0
+    DuelistOffhand: 0
+    Armor: 0
+    Helmet: 0
+    Shoulder: 0
+    Arm: 0
+    Feet: 0
+    Hair: 16
+    Face: 0
+  duelistConfig:
+    Melee: 0
+    Shield: 0
+    Bow: 0
+    Quiver: 0
+    Staff: 0
+    DuelistOffhand: 0
+    Armor: 0
+    Helmet: 0
+    Shoulder: 0
+    Arm: 0
+    Feet: 0
+    Hair: 16
+    Face: 0
